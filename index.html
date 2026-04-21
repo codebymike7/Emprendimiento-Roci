@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emprendimiento de Roci | Alquiler y Catering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Roci Eventos</div>
+            <ul>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Tu evento, impecable.</h1>
+        <p>Alquiler de vajilla, catering artesanal y servicio profesional.</p>
+        <a href="#catalogo" class="btn-principal">Ver Catálogo</a>
+    </section>
+
+    <section id="catalogo">
+        <h2>Nuestro Catálogo</h2>
+        <div class="contenedor-items">
+            <div class="item">
+                <img src="https://via.placeholder.com/150" alt="Platos">
+                <h3>Set de Platos</h3>
+                <p>Porcelana blanca de alta calidad.</p>
+                <button class="btn-pedido" onclick="pedirWhatsApp('Set de Platos')">Consultar</button>
+            </div>
+            
+            <div class="item">
+                <img src="https://via.placeholder.com/150" alt="Catering">
+                <h3>Finger Food</h3>
+                <p>Variedad de bocados gourmet.</p>
+                <button class="btn-pedido" onclick="pedirWhatsApp('Catering Finger Food')">Consultar</button>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <p>Contáctanos directamente por WhatsApp para presupuestos personalizados.</p>
+        <a href="https://wa.me/TUNUMERO" class="btn-whatsapp">Enviar Mensaje</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
